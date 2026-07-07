@@ -1,0 +1,7 @@
+version: "3.9"
+services:
+  mini-redis:
+    build: .
+    ports:
+      - "6379:6379"
+    restart: unless-stopped
